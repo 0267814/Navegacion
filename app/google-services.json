@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "836642373434",
+    "project_id": "movil-1a83f",
+    "storage_bucket": "movil-1a83f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:836642373434:android:5dc322b9c573da17ce9a03",
+        "android_client_info": {
+          "package_name": "com.example.peliculas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuTaWVKZJKHP_Ppa8ogCfodS6D5_W0Tz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
